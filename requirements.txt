@@ -1,0 +1,16 @@
+flask
+flask-pymongo
+werkzeug
+pandas
+numpy
+scikit-learn
+joblib
+bcrypt
+matplotlib
+seaborn
+plotly
+reportlab
+python-docx
+openai
+google-generativeai>=0.8.3
+python-dotenv>=1.0.0
